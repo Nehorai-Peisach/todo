@@ -1,0 +1,28 @@
+<main class="wrapper" role="main" aria-label="Todo List Application">
+  <section class="addWrapper" aria-label="Add new todo">
+    <app-input
+      [(value)]="newTodo"
+      placeholder="What needs to be done?"
+      [autoFocus]="true"
+      [maxLength]="100"
+      aria-label="Enter new todo item"
+    />
+    <app-btn text="Add Todo" (onClick)="addTodo()" aria-label="Add new todo item" />
+  </section>
+
+  <section class="todosWrapper" aria-label="Todo items" role="list">
+    @if(todos().length === 0){
+    <div class="no-todos" role="status" aria-live="polite">
+      <p>No todos yet. Add one above!</p>
+    </div>
+    }@else{ @for(todo of todos(); track todo.Id){
+    <app-todo
+      [data]="todo"
+      (toggleComplete)="toggleTodo($index)"
+      (delete)="deleteTodo($index)"
+      role="listitem"
+      [attr.aria-label]="'Todo: ' + todo.Title + (todo.IsDone ? ' (completed)' : ' (pending)')"
+    />
+    } }
+  </section>
+</main>

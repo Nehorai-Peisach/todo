@@ -1,0 +1,10 @@
+<button
+  (click)="onClickHandler()"
+  [class]="buttonClasses"
+  [disabled]="disabled() || loading()"
+  [type]="type()"
+  [attr.aria-busy]="loading()"
+  [attr.aria-disabled]="disabled()"
+>
+  <span [class.visually-hidden]="loading()">{{ text() }}</span>
+</button>

@@ -1,0 +1,17 @@
+<div class="input-container">
+  <input
+    #inputElement
+    [type]="type()"
+    [class]="inputClasses"
+    [value]="value()"
+    (input)="onInput($event)"
+    [placeholder]="placeholder()"
+    [disabled]="disabled()"
+    [readonly]="readonly()"
+    [required]="required()"
+    [attr.maxlength]="maxLength()"
+    [attr.aria-invalid]="false"
+    autocomplete="off"
+    spellcheck="false"
+  />
+</div>
