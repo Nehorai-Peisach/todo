@@ -2,6 +2,8 @@
 
 A full-stack todo application built with Angular frontend and Node.js/Express backend with SQL Server database.
 
+<img width="859" height="746" alt="image" src="https://github.com/user-attachments/assets/8e798b4c-fccf-445b-a67a-f07ab3855d15" />
+
 ## Project Structure
 
 ```
@@ -172,3 +174,4 @@ The Angular app includes reusable components:
 ## License
 
 This project is licensed under the MIT License.
+
